@@ -1,0 +1,39 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local config
+local.properties
+
+# Log files
+*.log
+
+# Keystore files (VERY important)
+*.jks
+*.keystore
+keystore.properties
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# APK / Bundles
+*.apk
+*.ap_
+*.aab
+
+# Native build
+.externalNativeBuild
+.cxx
+
+# Android Studio captures
+captures/
+
+# Misc
+*.orig

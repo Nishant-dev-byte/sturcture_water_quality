@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "467883356075",
+    "project_id": "fir-auth-backend-2c96d",
+    "storage_bucket": "fir-auth-backend-2c96d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:467883356075:android:ef2c1665ded152e582acee",
+        "android_client_info": {
+          "package_name": "com.nishant.firebase_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqxqwG4E31wpzOaRfMxU648L_d93cD80Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:467883356075:android:ec9f0ee2e83e7e2f82acee",
+        "android_client_info": {
+          "package_name": "com.nishant.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqxqwG4E31wpzOaRfMxU648L_d93cD80Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
