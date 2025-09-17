@@ -6,6 +6,7 @@ import android.text.TextUtils;
 import android.util.Log;
 import android.view.View;
 import android.widget.*;
+
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -43,6 +44,13 @@ public class MainActivity extends AppCompatActivity {
         FirebaseApp.initializeApp(this);
         auth = FirebaseAuth.getInstance();
         db = FirebaseFirestore.getInstance();
+
+        // ✅ Check if user is already signed in
+        if (auth.getCurrentUser() != null) {
+            startActivity(new Intent(MainActivity.this, DashboardActivity.class));
+            finish();
+            return;
+        }
 
         phoneEditText = findViewById(R.id.phoneEditText);
         otpEditText = findViewById(R.id.otpEditText);
@@ -101,7 +109,6 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onVerificationCompleted(@NonNull PhoneAuthCredential credential) {
                 Log.d(TAG, "onVerificationCompleted: auto-retrieval");
-                // Auto-retrieval or instant validation
                 signInWithPhoneAuthCredential(credential);
             }
 
@@ -110,7 +117,6 @@ public class MainActivity extends AppCompatActivity {
                 startLoading(false);
                 Log.e(TAG, "onVerificationFailed: " + e.getMessage(), e);
                 toast("Verification failed: " + e.getMessage());
-                // Keep OTP section hidden if failed to send code
                 otpSection.setVisibility(View.GONE);
                 resendOtpButton.setVisibility(View.GONE);
             }

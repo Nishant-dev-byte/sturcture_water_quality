@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌊 Water Quality Dashboard"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#004080"
+            android:paddingBottom="16dp" />
+
+        <!-- 🗺️ State Selection -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Select State" android:textSize="16sp" android:textStyle="bold" />
+        <Spinner android:id="@+id/stateSpinner" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <!-- 🏞️ District Selection -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Select District" android:textSize="16sp" android:textStyle="bold" android:paddingTop="16dp" />
+        <Spinner android:id="@+id/districtSpinner" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <!-- 🏢 Division Office -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Select Division Office" android:textSize="16sp" android:textStyle="bold" android:paddingTop="16dp" />
+        <Spinner android:id="@+id/divisionSpinner" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <!-- 🏬 Subdivision Office -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Select Subdivision Office" android:textSize="16sp" android:textStyle="bold" android:paddingTop="16dp" />
+        <Spinner android:id="@+id/subdivisionSpinner" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <!-- ✅ Submit Button -->
+        <Button
+            android:id="@+id/submitButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit Selection"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:background="#004080"
+            android:layout_marginTop="24dp"
+            android:padding="12dp" />
+    </LinearLayout>
+</ScrollView>

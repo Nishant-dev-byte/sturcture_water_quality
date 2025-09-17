@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity -->
+    <string name="app_name">नीरसाथी</string>
+    <string name="subtitle">जल निगरानी पहल</string>
+
+    <!-- Top bar -->
+    <string name="login_id_label">लॉगिन आईडी: %1$s</string>
+    <string name="choose_language">भाषा चुनें</string>
+
+    <!-- Announcements -->
+    <string name="no_announcements">अभी कोई घोषणा नहीं</string>
+    <string name="announcement_error">घोषणाएँ लोड करने में विफल</string>
+    <string name="untitled">शीर्षकहीन</string>
+
+    <!-- Logout -->
+    <string name="logout_title">साइन आउट</string>
+    <string name="logout_confirm">क्या आप वाकई साइन आउट करना चाहते हैं?</string>
+    <string name="logout_yes">हाँ</string>
+    <string name="logout_cancel">रद्द करें</string>
+
+    <!-- Buttons -->
+    <string name="btn_water_quality">पानी की गुणवत्ता</string>
+    <string name="btn_mc_water_supply">नगर परिषद जलापूर्ति</string>
+    <string name="btn_logout">लॉगआउट</string>
+
+
+        <string name="announcement_title">📢 घोषणाएँ</string>
+        <string name="btn_water_tips">पानी से जुड़ी सलाह</string>
+        <string name="btn_paani_bachao">पानी बचाओ</string>
+        <string name="btn_complaint_history">शिकायत इतिहास</string>
+        <string name="btn_register_complaint">शिकायत दर्ज करें</string>
+
+
+</resources>

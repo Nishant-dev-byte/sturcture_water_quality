@@ -1,3 +1,31 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <!-- App identity -->
+    <string name="app_name">NeerSaathi</string>
+    <string name="subtitle">Water Surveillance Initiative</string>
+
+    <!-- Top bar -->
+
+    <string name="login_id_label">Login ID: %1$s</string>
+    <string name="choose_language">Choose Language</string>
+    <string name="announcement_title">📢 Announcements</string>
+    <string name="btn_water_tips">Water Tips</string>
+    <string name="btn_paani_bachao">Paani Bachao</string>
+    <string name="btn_complaint_history">Complaint History</string>
+    <string name="btn_register_complaint">Register Complaint</string>
+
+    <!-- Announcements -->
+    <string name="no_announcements">No announcements yet</string>
+    <string name="announcement_error">Failed to load announcements</string>
+    <string name="untitled">Untitled</string>
+
+    <!-- Logout -->
+    <string name="logout_title">Sign Out</string>
+    <string name="logout_confirm">Are you sure you want to sign out?</string>
+    <string name="logout_yes">Yes</string>
+    <string name="logout_cancel">Cancel</string>
+
+    <!-- Buttons -->
+    <string name="btn_water_quality">Water Quality</string>
+    <string name="btn_mc_water_supply">MC Water Supply</string>
+    <string name="btn_logout">Logout</string>
 </resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity -->
+    <string name="app_name">ਨੀਰਸਾਥੀ</string>
+    <string name="subtitle">ਪਾਣੀ ਨਿਗਰਾਨੀ ਪਹਿਲ</string>
+
+    <!-- Top bar -->
+    <string name="login_id_label">ਲਾਗਇਨ ਆਈ.ਡੀ.: %1$s</string>
+    <string name="choose_language">ਭਾਸ਼ਾ ਚੁਣੋ</string>
+
+    <!-- Announcements -->
+    <string name="no_announcements">ਹਾਲੇ ਕੋਈ ਐਲਾਨ ਨਹੀਂ</string>
+    <string name="announcement_error">ਐਲਾਨ ਲੋਡ ਕਰਨ ਵਿੱਚ ਅਸਫਲ</string>
+    <string name="untitled">ਬਿਨਾ ਸਿਰਲੇਖ</string>
+
+    <!-- Logout -->
+    <string name="logout_title">ਸਾਇਨ ਆਉਟ</string>
+    <string name="logout_confirm">ਕੀ ਤੁਸੀਂ ਯਕੀਨਨ ਸਾਇਨ ਆਉਟ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?</string>
+    <string name="logout_yes">ਹਾਂ</string>
+    <string name="logout_cancel">ਰੱਦ ਕਰੋ</string>
+
+    <!-- Buttons -->
+    <string name="btn_water_quality">ਪਾਣੀ ਦੀ ਗੁਣਵੱਤਾ</string>
+    <string name="btn_mc_water_supply">ਐਮਸੀ ਵਾਟਰ ਸਪਲਾਈ</string>
+    <string name="btn_logout">ਲੌਗਆਉਟ</string>
+
+
+        <string name="announcement_title">📢 ਐਲਾਨ</string>
+        <string name="btn_water_tips">ਪਾਣੀ ਸੰਬੰਧੀ ਸੁਝਾਵ</string>
+        <string name="btn_paani_bachao">ਪਾਣੀ ਬਚਾਓ</string>
+        <string name="btn_complaint_history">ਸ਼ਿਕਾਇਤ ਇਤਿਹਾਸ</string>
+        <string name="btn_register_complaint">ਸ਼ਿਕਾਇਤ ਦਰਜ ਕਰੋ</string>
+
+
+</resources>
